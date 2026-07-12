@@ -1,0 +1,1 @@
+Place custom icons or SVG assets here if you want to replace the Font Awesome icons later.
